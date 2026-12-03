@@ -1,6 +1,6 @@
 # magi2 — vídeo com IA por ~6× menos, com o prompt certo
 
-[![magi2](guia/assets/banner.jpg)](https://inematds.github.io/magi2/guia/)
+[![magi2](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-magi2/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,12 +12,12 @@ mais caros. O kit traz as dicas de prompt reunidas das fontes, 10 pedidos pronto
 o prompt, confere os limites do modelo e mostra o custo antes de gastar. Para gerar, você precisa de uma conta numa
 API que tenha o MAGI-2.
 
-> **Situação (30/11/2026):** o kit está pronto, mas **ainda não foi testado pelo INEMA**; os testes em português
+> **Situação (30/11/2026):** o kit está pronto, mas **ainda não foi testado pelo ARCKHÉ AI**; os testes em português
 > esperam o acesso à API. Os números vêm da Sand.ai e de testes publicados (ver [FONTES.md](FONTES.md)).
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/magi2/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-magi2/guia/**
 
 Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)** · Como escrever o prompt: **[PROMPTS.md](PROMPTS.md)**
 
@@ -26,7 +26,7 @@ Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)** · Como escrever o prompt: **[
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia https://github.com/inematds/magi2 (README, PROMPTS.md, FONTES.md e a pasta modelos/).
+Leia https://github.com/linnoff88-dev/arckhe-magi2 (README, PROMPTS.md, FONTES.md e a pasta modelos/).
 Minha ideia de vídeo: "<uma frase>". Meus arquivos: <fotos, vídeos, voz>.
 1. Me diga, em linguagem simples, se o MAGI-2 serve para essa ideia ou se é um dos casos em que ele falha.
 2. Se servir, escreva o pedido em YAML no formato dos modelos, com as falas em português.
@@ -64,7 +64,7 @@ Quem faz: 🧠 você · ⚙️ script · 🤖 Claude Code/Codex
 
 ### Instalar
 ```bash
-git clone https://github.com/inematds/magi2 && cd magi2
+git clone https://github.com/linnoff88-dev/arckhe-magi2 && cd magi2
 python3 -m unittest discover -s tests      # 30 testes, sem rede e sem chave
 python3 magi2.py pedido modelos/01-motion-graphics.yaml
 ```
@@ -107,7 +107,7 @@ falsa (createTask → recordInfo → download → registro do taskId); via Sand 
 ## Uso responsável
 Use rosto e voz só seus ou com autorização. Não gere vídeo que se passe por outra pessoa.
 
-Projetos e cursos gratuitos: https://inema.club
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-magi2
 
 ## Licença
 MIT

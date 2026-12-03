@@ -1,6 +1,6 @@
 # Folha de personagem e cenário (para usar como referência no MAGI-2)
 
-Gere com o seu gerador de imagem (no INEMA: Codex `image_gen`). Depois suba a imagem para uma URL pública
+Gere com o seu gerador de imagem (no ARCKHÉ AI: Codex `image_gen`). Depois suba a imagem para uma URL pública
 e ponha como `Image 1` no pedido. **A ordem em que você lista as imagens é a numeração.**
 
 ## Folha de personagem (16:9, alta qualidade)

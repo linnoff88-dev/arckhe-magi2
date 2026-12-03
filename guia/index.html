@@ -4,38 +4,39 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MAGI-2 — vídeo com IA por menos: o kit monta o pedido e mostra o custo</title>
-<meta name="description" content="Kit grátis do INEMA para o MAGI-2, o modelo de vídeo da Sand.ai: até 30 s em 1080p com fala, efeitos e música. Dicas de prompt, 10 pedidos prontos em português e um motor que mostra o custo antes de gastar. Ainda não testado pelo INEMA.">
+<meta name="description" content="Kit grátis do ARCKHÉ AI para o MAGI-2, o modelo de vídeo da Sand.ai: até 30 s em 1080p com fala, efeitos e música. Dicas de prompt, 10 pedidos prontos em português e um motor que mostra o custo antes de gastar. Ainda não testado pelo ARCKHÉ AI.">
 <meta property="og:title" content="MAGI-2 — vídeo com IA por menos">
-<meta property="og:description" content="Vídeo com IA custa caro. Num teste, saiu ~6× menos. O kit monta o seu pedido. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/magi2/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/magi2/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/magi2/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/magi2/guia/es/">
+<meta property="og:description" content="Vídeo com IA custa caro. Num teste, saiu ~6× menos. O kit monta o seu pedido. Grátis no https://linnoff88-dev.github.io/arckhe-magi2, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-magi2/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-magi2/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-magi2/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-magi2/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;
-    --amb-t:#FACC15;
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --amb:#FACC15; --bad:#F0918A; --nd:#1b1b24; --ndon:#2a2410;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;
+    --amb-t:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --amb:#6C67BD; --bad:#F0918A; --nd:#1b1b24; --ndon:#2a2410;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
-    --amb:#a16207; --bad:#A83426; --nd:#ffffff; --ndon:#FEF9C3;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
+    --amb:#6C67BD; --bad:#A83426; --nd:#ffffff; --ndon:#6C67BD;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -45,7 +46,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -58,7 +59,7 @@
   .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut);font-weight:600}
   .menu a:hover{color:var(--txt)}
@@ -73,11 +74,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.17rem);line-height:1.55;margin-top:18px;max-width:34em}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .hero .f2{grid-area:f2;align-self:start}.hero .f1{grid-area:f1;align-self:start}
@@ -160,8 +161,8 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}
 
@@ -235,7 +236,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -268,9 +269,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-magi2" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-magi2" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#jeitos">3 jeitos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a>
@@ -291,7 +292,7 @@
     </h1>
     <p class="lead">Pare de queimar crédito em vídeo que sai errado. O <span class="nb">MAGI-2</span>, da Sand.ai, faz até 30 segundos em alta definição com fala, efeitos e música. O kit escreve o pedido certo em português e mostra o custo antes de você gastar. Num teste publicado (patrocinado), saiu ~6× mais barato que o Seedance 2.5, um modelo concorrente mais caro.</p>
   </div>
-  <figure class="f2"><img src="assets/banner.jpg" alt="MAGI-2: vídeo com IA por menos, o prompt certo antes de gastar" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../capa/capa.png" alt="MAGI-2: vídeo com IA por menos, o prompt certo antes de gastar" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Ver o pedido e começar
@@ -301,10 +302,10 @@
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kit grátis e aberto. Sem programar: você cola um pedido no Claude Code ou no Codex (o ChatGPT do navegador não roda o programa).</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Para gerar, uma conta paga num serviço com o MAGI-2: ~US$ 0,09 por segundo de vídeo (preço de terceiros, lido em 30/11/2026).</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ainda não testado pelo INEMA: o primeiro vídeo espera o acesso ao serviço.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ainda não testado pelo ARCKHÉ AI: o primeiro vídeo espera o acesso ao serviço.</span></li>
     </ul>
   </div>
-  <figure class="f1"><img src="assets/hero.jpg" alt="Câmera de cinema e claquete numa mesa escura, diante de uma tela com uma cena de filme e uma onda de som dourada" width="1100" height="733"></figure>
+  <figure class="f1"><img src="assets/hero.jpg" alt="Câmera de carckhe e claquete numa mesa escura, diante de uma tela com uma cena de filme e uma onda de som dourada" width="1100" height="733"></figure>
 </div></header>
 
 <main>
@@ -318,7 +319,7 @@
     <li><b>10 pedidos prontos</b>, com as falas já em português;</li>
     <li><b>o motor</b>: um programa que monta o pedido, confere os limites do modelo e mostra o custo antes de enviar.</li>
   </ul>
-  <p class="mut">Baseado no <a href="https://sand.ai/blog/magi-2/" target="_blank" rel="noopener">blog oficial da Sand.ai</a> e em testes publicados. O kit não é oficial da Sand.ai e ainda não foi testado pelo INEMA.</p>
+  <p class="mut">Baseado no <a href="https://sand.ai/blog/magi-2/" target="_blank" rel="noopener">blog oficial da Sand.ai</a> e em testes publicados. O kit não é oficial da Sand.ai e ainda não foi testado pelo ARCKHÉ AI.</p>
 </div></div></section>
 
 <!-- ========== PARA QUEM ========== -->
@@ -347,7 +348,7 @@
 
 <!-- ========== COMO FUNCIONA ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo"><img src="assets/banner-grade.jpg" alt="Vídeo com IA por menos: o que é, para quem, como funciona, os 3 jeitos, quanto custa e onde falha" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo"><img src="assets/../capa/capa.png" alt="Vídeo com IA por menos: o que é, para quem, como funciona, os 3 jeitos, quanto custa e onde falha" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">Como funciona</p>
   <h2>Da ideia ao vídeo, em 7 passos</h2>
@@ -506,7 +507,7 @@
 
   <div class="questao" id="portugues">
   <h3 class="q-tit"><span>1</span>Funciona em português?</h3>
-  <p class="sub">Ainda não se sabe, e é o primeiro teste que o INEMA vai fazer quando tiver acesso ao serviço. O que existe hoje é um aviso do próprio fabricante.</p>
+  <p class="sub">Ainda não se sabe, e é o primeiro teste que o ARCKHÉ AI vai fazer quando tiver acesso ao serviço. O que existe hoje é um aviso do próprio fabricante.</p>
   <figure class="largo m"><img src="assets/q-portugues.jpg" alt="Microfone de estúdio e fone de ouvido diante de uma tela com uma onda sonora dourada" loading="lazy" width="760" height="507"></figure>
   <div class="duas">
     <div class="bloco">
@@ -516,7 +517,7 @@
     <div class="bloco">
       <h3>O que o kit faz</h3>
       <p>Os 10 pedidos já vêm com as falas escritas em português, entre aspas, com o nome de quem fala. Nunca peça para o modelo traduzir. Os nomes das partes do pedido ficam em inglês, como o modelo e as fontes usam.</p>
-      <p class="medido">Ainda não testado em português pelo INEMA.</p>
+      <p class="medido">Ainda não testado em português pelo ARCKHÉ AI.</p>
     </div>
   </div>
   <p class="analogia"><b>Como no dia a dia:</b> o dublador lê o que está no roteiro. Se você entrega o roteiro em inglês e pede para ele traduzir de cabeça na hora da gravação, sai pior.</p>
@@ -543,7 +544,7 @@
   <div class="questao" id="custo">
   <h3 class="q-tit"><span>3</span>Quanto custa de verdade?</h3>
   <p class="sub">O preço por segundo é baixo, mas só existe alta definição: não há rascunho barato, e cada tentativa paga o preço cheio. O que pesa é quantas vezes você refaz.</p>
-  <figure class="largo m"><img src="assets/q-custo.jpg" alt="Mão contando moedas ao lado de um cronômetro e de uma claquete de cinema" loading="lazy" width="760" height="507"></figure>
+  <figure class="largo m"><img src="assets/q-custo.jpg" alt="Mão contando moedas ao lado de um cronômetro e de uma claquete de carckhe" loading="lazy" width="760" height="507"></figure>
   <div class="duas">
     <div class="bloco">
       <h3>As contas de uma tentativa</h3>
@@ -598,10 +599,10 @@
     <div class="bloco">
       <h3>O kit não promete</h3>
       <ul class="lista">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Resultado testado.</strong><span>O INEMA ainda não gerou nenhum vídeo com o MAGI-2, nem em português.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Resultado testado.</strong><span>O ARCKHÉ AI ainda não gerou nenhum vídeo com o MAGI-2, nem em português.</span></div></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>O preço de hoje amanhã.</strong><span>São preços de terceiros, lidos em 30/11/2026.</span></div></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Bons resultados onde o modelo falha.</strong><span>Ação extremamente rápida, desenho 2D em plano aberto, som com muitas camadas e o seu rosto em 30 s seguidos. Os três primeiros a própria Sand.ai admite.</span></div></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Ser oficial.</strong><span>O kit é do INEMA, não da Sand.ai.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Ser oficial.</strong><span>O kit é do ARCKHÉ AI, não da Sand.ai.</span></div></li>
       </ul>
     </div>
   </div>
@@ -622,7 +623,7 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia https://github.com/inematds/magi2 (README, PROMPTS.md, FONTES.md e a pasta modelos/).
+<pre id="pedidoTxt">Leia https://github.com/linnoff88-dev/arckhe-magi2 (README, PROMPTS.md, FONTES.md e a pasta modelos/).
 Minha ideia de vídeo: "&lt;uma frase&gt;". Meus arquivos: &lt;fotos, vídeos, voz&gt;.
 1. Me diga, em linguagem simples, se o MAGI-2 serve para essa ideia ou se é um dos casos em que ele falha.
 2. Se servir, escreva o pedido em YAML no formato dos modelos, com as falas em português.
@@ -631,9 +632,9 @@ Não envie nada para a API antes do meu sim.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Leia as <a href="https://github.com/inematds/magi2/blob/main/PROMPTS.md" target="_blank" rel="noopener">dicas de prompt</a> e o que se sabe do modelo, com a fonte de cada número, em <a href="https://github.com/inematds/magi2/blob/main/FONTES.md" target="_blank" rel="noopener">FONTES</a>. Não há versão online do kit. O MAGI-2 também aparece em apps, como o Higgsfield; a lista está em FONTES.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. O kit é um repositório aberto no GitHub, e a sua IA baixa e prepara tudo com o seu sim:</p><p class="end"><a href="https://github.com/inematds/magi2" target="_blank" rel="noopener">https://github.com/inematds/magi2</a></p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, os campos do pedido, os testes e os arquivos estão no <a href="https://github.com/inematds/magi2#instala%C3%A7%C3%A3o-t%C3%A9cnica" target="_blank" rel="noopener">README, na instalação técnica</a>. Para montar o programa do zero, passo a passo: <a href="https://github.com/inematds/magi2/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a>.</p></div>
+    <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Leia as <a href="https://github.com/linnoff88-dev/arckhe-magi2/blob/main/PROMPTS.md" target="_blank" rel="noopener">dicas de prompt</a> e o que se sabe do modelo, com a fonte de cada número, em <a href="https://github.com/linnoff88-dev/arckhe-magi2/blob/main/FONTES.md" target="_blank" rel="noopener">FONTES</a>. Não há versão online do kit. O MAGI-2 também aparece em apps, como o Higgsfield; a lista está em FONTES.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. O kit é um repositório aberto no GitHub, e a sua IA baixa e prepara tudo com o seu sim:</p><p class="end"><a href="https://github.com/linnoff88-dev/arckhe-magi2" target="_blank" rel="noopener">https://github.com/linnoff88-dev/arckhe-magi2</a></p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, os campos do pedido, os testes e os arquivos estão no <a href="https://github.com/linnoff88-dev/arckhe-magi2#instala%C3%A7%C3%A3o-t%C3%A9cnica" target="_blank" rel="noopener">README, na instalação técnica</a>. Para montar o programa do zero, passo a passo: <a href="https://github.com/linnoff88-dev/arckhe-magi2/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -653,9 +654,9 @@ Não envie nada para a API antes do meu sim.</pre>
     <div class="numero"><b>30 s</b><span>de vídeo por pedido, em 1080p e 25 quadros por segundo, com imagem e som gerados juntos. Fonte: blog da Sand.ai.</span></div>
     <div class="numero"><b>20</b><span>referências por pedido: 10 imagens, 5 vídeos e 5 áudios. Fonte: blog da Sand.ai.</span></div>
     <div class="numero"><b>US$ 12,20</b><span>contra US$ 67,99 do Seedance 2.5 nos mesmos 7 testes (cerca de 5,6 vezes menos). Fonte: guia de teste patrocinado pelo Higgsfield.</span></div>
-    <div class="numero nosso"><b>30 de 30</b><span>testes do programa do kit passam, sem internet e sem chave. Medido pelo INEMA em 30/11/2026.</span></div>
+    <div class="numero nosso"><b>30 de 30</b><span>testes do programa do kit passam, sem internet e sem chave. Medido pelo ARCKHÉ AI em 30/11/2026.</span></div>
   </div>
-  <p class="sub">Só o último número foi medido pelo INEMA, e ele mede o programa, não os vídeos. Os outros vêm da Sand.ai e de testes publicados por terceiros (patrocinados, uma geração por teste), lidos em 30/11/2026. O preço de US$ 0,088 por segundo vem de uma alteração pública num projeto aberto (<a href="https://github.com/l-portet/higgsfree/pull/30" target="_blank" rel="noopener">higgsfree #30</a>), marcada como não verificada.</p>
+  <p class="sub">Só o último número foi medido pelo ARCKHÉ AI, e ele mede o programa, não os vídeos. Os outros vêm da Sand.ai e de testes publicados por terceiros (patrocinados, uma geração por teste), lidos em 30/11/2026. O preço de US$ 0,088 por segundo vem de uma alteração pública num projeto aberto (<a href="https://github.com/l-portet/higgsfree/pull/30" target="_blank" rel="noopener">higgsfree #30</a>), marcada como não verificada.</p>
   <p class="sub">Enquanto o vídeo do kit não sai, estes são os dois testes publicados em que o kit se baseia (em inglês, patrocinados, uma geração por teste):</p>
   <ul class="testes">
     <li><a href="https://www.youtube.com/watch?v=vcrudqu67e8" target="_blank" rel="noopener">Comparação às cegas em 7 níveis, MAGI-2 contra Seedance 2.5</a><span>Ganhou nos níveis 1 a 6 e perdeu feio no 7, o rosto real em 30 s.</span></li>
@@ -670,18 +671,18 @@ Não envie nada para a API antes do meu sim.</pre>
   <div class="faq">
     <details><summary>Preciso programar?</summary><p>Não. Você cola o pedido e a sua IA escreve o pedido do vídeo, roda o programa e mostra o custo. Você só diz sim ou não.</p></details>
     <details><summary>O kit custa alguma coisa?</summary><p>O kit é grátis e aberto. O que custa é o vídeo, pago ao serviço que gera, por segundo. Conferir o pedido e o custo não gasta nada.</p></details>
-    <details><summary>É da Sand.ai?</summary><p>Não. É um kit do INEMA, feito a partir do blog oficial da Sand.ai e de testes publicados por terceiros.</p></details>
+    <details><summary>É da Sand.ai?</summary><p>Não. É um kit do ARCKHÉ AI, feito a partir do blog oficial da Sand.ai e de testes publicados por terceiros.</p></details>
     <details><summary>Dá para usar sem o programa, num app?</summary><p>O MAGI-2 também aparece em apps (Higgsfield, OpenArt, VidMuse e Picsart, segundo a divulgação). O kit não testou nenhum deles. O programa do kit monta o pedido e mostra o custo sem gastar, e só envia por API, hoje pelo kie.ai.</p></details>
     <details><summary>Por que não pedir 30 segundos direto?</summary><p>Porque cada tentativa paga o preço cheio. Acerte o visual com 8 a 10 segundos e só depois vá para 30. Com o seu rosto, fique nos clipes curtos.</p></details>
     <details><summary>O MAGI-2 é aberto?</summary><p>Ainda não. A Sand.ai prometeu abrir o modelo e publicar um relatório técnico; em 30/11/2026 isso ainda não tinha saído.</p></details>
-    <details><summary>Quando o INEMA vai testar?</summary><p>Quando houver acesso ao serviço. O primeiro teste é a fala em português; o resultado entra neste guia.</p></details>
+    <details><summary>Quando o ARCKHÉ AI vai testar?</summary><p>Quando houver acesso ao serviço. O primeiro teste é a fala em português; o resultado entra neste guia.</p></details>
   </div>
 </div></div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: que vídeo faria hoje se cada segundo custasse menos de 10 centavos de dólar?</h2>
-  <p>Venha contar e ver outros kits grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Venha contar e ver outros kits grátis no <a href="https://linnoff88-dev.github.io/arckhe-magi2" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-magi2</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 
@@ -689,9 +690,9 @@ Não envie nada para a API antes do meu sim.</pre>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>magi2 · kit do INEMA para o MAGI-2</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/magi2" target="_blank" rel="noopener">GitHub</a>
+    <span>magi2 · kit do ARCKHÉ AI para o MAGI-2</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-magi2" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-magi2" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

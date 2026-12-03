@@ -1,6 +1,6 @@
 # MAGI-2 — o que se sabe e de onde veio
 
-Lido em 30/11/2026. **Nada aqui foi testado pelo INEMA ainda**: os testes ficam para quando houver acesso à API.
+Lido em 30/11/2026. **Nada aqui foi testado pelo ARCKHÉ AI ainda**: os testes ficam para quando houver acesso à API.
 Cada linha diz a fonte e o grau de confiança.
 
 ## Ficha técnica (fonte oficial: [blog da Sand.ai](https://sand.ai/blog/magi-2/))

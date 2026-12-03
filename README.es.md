@@ -1,6 +1,6 @@
 # magi2 — video con IA por ~6× menos, con el prompt correcto
 
-[![magi2](guia/assets/banner-es.jpg)](https://inematds.github.io/magi2/guia/es/)
+[![magi2](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-magi2/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,12 +12,12 @@ modelos más caros. El kit incluye los consejos de prompt reunidos de las fuente
 el prompt, revisa los límites del modelo y muestra el costo antes de gastar. Para generar, necesitas una cuenta en una
 API que ofrezca MAGI-2.
 
-> **Estado (30/11/2026):** el kit está listo, pero **INEMA todavía no lo ha probado**; las pruebas en portugués
+> **Estado (30/11/2026):** el kit está listo, pero **ARCKHÉ AI todavía no lo ha probado**; las pruebas en portugués
 > están a la espera del acceso a la API. Las cifras vienen de Sand.ai y de pruebas publicadas (ver [FONTES.md](FONTES.md) (en portugués)).
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/magi2/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-magi2/guia/es/**
 
 Construir desde cero: **[PLAYBOOK.md](PLAYBOOK.md) (en portugués)** · Cómo escribir el prompt: **[PROMPTS.md](PROMPTS.md) (en portugués)**
 
@@ -26,7 +26,7 @@ Construir desde cero: **[PLAYBOOK.md](PLAYBOOK.md) (en portugués)** · Cómo es
 Abre Claude Code o Codex en una carpeta tuya y pega:
 
 ```text
-Lee https://github.com/inematds/magi2 (README, PROMPTS.md, FONTES.md y la carpeta modelos/).
+Lee https://github.com/linnoff88-dev/arckhe-magi2 (README, PROMPTS.md, FONTES.md y la carpeta modelos/).
 Mi idea de video: "<una frase>". Mis archivos: <fotos, videos, voz>.
 1. Dime, en lenguaje sencillo, si MAGI-2 sirve para esta idea o si es uno de los casos en los que falla.
 2. Si sirve, escribe el pedido en YAML con el formato de los modelos, con los diálogos ya escritos en el idioma del video.
@@ -64,7 +64,7 @@ Quién lo hace: 🧠 tú · ⚙️ script · 🤖 Claude Code/Codex
 
 ### Instalar
 ```bash
-git clone https://github.com/inematds/magi2 && cd magi2
+git clone https://github.com/linnoff88-dev/arckhe-magi2 && cd magi2
 python3 -m unittest discover -s tests      # 29 testes, sem rede e sem chave
 python3 magi2.py pedido modelos/01-motion-graphics.yaml
 ```
@@ -107,7 +107,7 @@ simulada (createTask → recordInfo → descarga → registro del taskId); la v�
 ## Uso responsable
 Usa solo tu propio rostro y tu propia voz, o los de otras personas con autorización. No generes videos que suplanten a otra persona.
 
-Proyectos y cursos gratuitos: https://inema.club
+Proyectos y cursos gratuitos: https://linnoff88-dev.github.io/arckhe-magi2
 
 ## Licencia
 MIT

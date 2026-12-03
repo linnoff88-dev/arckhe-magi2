@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-magi2 — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-magi2/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-magi2</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-magi2/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-magi2/guia/">Guia</a></div>
+<div class="wrap">
+<h1>magi2 — vídeo com IA por ~6× menos, com o prompt certo</h1>
+<p><a href="capa/capa.png">![magi2</a>](https://linnoff88-dev.github.io/arckhe-magi2/guia/)</p>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<h2>O que é</h2>
+<p>O magi2 é um kit grátis para fazer vídeo com o MAGI-2, o modelo de vídeo da Sand.ai que gera até 30 segundos em 1080p</p>
+<p>com fala, efeitos e música juntos. Serve para quem cria conteúdo e quer vídeo com IA sem pagar o preço dos modelos</p>
+<p>mais caros. O kit traz as dicas de prompt reunidas das fontes, 10 pedidos prontos em português e um motor que monta</p>
+<p>o prompt, confere os limites do modelo e mostra o custo antes de gastar. Para gerar, você precisa de uma conta numa</p>
+<p>API que tenha o MAGI-2.</p>
+<p>> <strong>Situação (30/11/2026):</strong> o kit está pronto, mas <strong>ainda não foi testado pelo ARCKHÉ AI</strong>; os testes em português</p>
+<p>> esperam o acesso à API. Os números vêm da Sand.ai e de testes publicados (ver <a href="FONTES.md">FONTES.md</a>).</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-magi2/guia/</strong></p>
+<p>Construir do zero: <strong><a href="PLAYBOOK.md">PLAYBOOK.md</a></strong> · Como escrever o prompt: <strong><a href="PROMPTS.md">PROMPTS.md</a></strong></p>
+<h2>Peça para a sua IA</h2>
+<p>Abra o Claude Code ou o Codex numa pasta sua e cole:</p>
+<pre>
+Leia https://github.com/linnoff88-dev/arckhe-magi2 (README, PROMPTS.md, FONTES.md e a pasta modelos/).
+Minha ideia de vídeo: &quot;&lt;uma frase&gt;&quot;. Meus arquivos: &lt;fotos, vídeos, voz&gt;.
+1. Me diga, em linguagem simples, se o MAGI-2 serve para essa ideia ou se é um dos casos em que ele falha.
+2. Se servir, escreva o pedido em YAML no formato dos modelos, com as falas em português.
+3. Rode &quot;python3 magi2.py pedido&quot; e me mostre o prompt e o custo.
+Não envie nada para a API antes do meu sim.
+</pre>
+<p>---</p>
+<h2>Baseado em</h2>
+<ul>
+<li><strong><a href="https://sand.ai/blog/magi-2/">Blog da Sand.ai</a></strong>: ficha técnica, limites admitidos e os achados sobre direção automática e outros idiomas.</li>
+<li><strong>Guia de 7 níveis e dois vídeos de teste</strong> comparando com o Seedance 2.5 (conteúdo patrocinado pelo Higgsfield; uma geração por teste).</li>
+<li><strong><a href="https://github.com/l-portet/higgsfree/pull/30">PR higgsfree #30</a></strong>: campos e preço do MAGI-2 no kie.ai (marcado como não verificado).</li>
+</ul>
+<h2>O processo, do início ao fim</h2>
+<p>Quem faz: 🧠 você · ⚙️ script · 🤖 Claude Code/Codex</p>
+<p>1. 🧠 <strong>Ter a ideia em uma frase</strong> e separar fotos, vídeos e voz, se houver.</p>
+<p>2. 🤖 <strong>Escrever o pedido</strong> (<code>meu-pedido.yaml</code>) a partir de um modelo de <code>modelos/</code> e das regras de <a href="PROMPTS.md">PROMPTS.md</a>.</p>
+<p>3. ⚙️ <strong>Conferir sem gastar:</strong> <code>python3 magi2.py pedido meu-pedido.yaml</code> mostra o prompt, a chamada, o custo e os avisos.</p>
+<p>4. 🧠 <strong>Subir as referências</strong> para URLs públicas (a API não lê arquivo do seu computador).</p>
+<p>5. 🧠 + ⚙️ <strong>Enviar:</strong> <code>python3 magi2.py enviar meu-pedido.yaml --sim</code> envia, espera e baixa o MP4.</p>
+<p>6. ⚙️ + 🧠 <strong>Revisar:</strong> <code>python3 magi2.py revisar meu-pedido.mp4</code> faz a folha de quadros; o áudio você ouve com fone.</p>
+<p>7. ⚙️ <strong>Emendar</strong> clipes curtos (rosto real): <code>python3 magi2.py emendar final.mp4 a.mp4 b.mp4</code>.</p>
+<h2>Instalação técnica</h2>
+<h3>Pré-requisitos</h3>
+<ul>
+<li>Python 3.10+ (testado no 3.12.3) com PyYAML (<code>sudo apt install python3-yaml</code> ou <code>python3 -m pip install --user --break-system-packages pyyaml</code>).</li>
+<li>ffmpeg/ffprobe (testado no 6.1.1), para <code>revisar</code> e <code>emendar</code>.</li>
+<li>Para enviar: uma chave de API num serviço com o MAGI-2. Hoje o motor fala com o <strong>kie.ai</strong> (<code>KIE_API_KEY</code>).</li>
+</ul>
+<p>A via oficial <strong>Sand.ai</strong> (<code>--via sand</code>) está preparada, mas recusa o envio até alguém preencher o endpoint (PLAYBOOK, passo 9).</p>
+<h3>Instalar</h3>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-magi2 &amp;&amp; cd magi2
+python3 -m unittest discover -s tests      # 30 testes, sem rede e sem chave
+python3 magi2.py pedido modelos/01-motion-graphics.yaml
+</pre>
+<h3>Comandos</h3>
+<table>
+<tr><th>Comando</th><th>O que faz</th><th>Gasta?</th></tr>
+<tr><th>`magi2.py montar &lt;pedido.yaml&gt;`</th><th>imprime o prompt montado nos blocos</th><th>não</th></tr>
+<tr><th>`magi2.py pedido &lt;pedido.yaml&gt;`</th><th>valida, mostra a chamada e o custo</th><th>não</th></tr>
+<tr><th>`magi2.py enviar &lt;pedido.yaml&gt;`</th><th>igual ao `pedido` e avisa que nada foi enviado</th><th>não</th></tr>
+<tr><th>`magi2.py enviar &lt;pedido.yaml&gt; --sim`</th><th>envia, espera até 30 min, baixa e revisa</th><th>**sim**</th></tr>
+<tr><th>`magi2.py status &lt;task_id&gt;`</th><th>consulta uma tarefa enviada</th><th>não</th></tr>
+<tr><th>`magi2.py revisar &lt;video.mp4&gt;`</th><th>folha de 6 quadros do começo ao fim</th><th>não</th></tr>
+<tr><th>`magi2.py emendar &lt;saida.mp4&gt; &lt;a.mp4&gt; &lt;b.mp4&gt;...`</th><th>junta clipes a 25 fps, com áudio</th><th>não</th></tr>
+</table>
+<h3>O pedido (YAML)</h3>
+<p>Campos: <code>modo</code> (<code>texto</code> · <code>imagem</code> · <code>referencia</code>), <code>via</code>, <code>duracao</code> (4–30), <code>proporcao</code>, <code>audio</code>, <code>referencias</code></p>
+<p>(<code>imagens</code>/<code>videos</code>/<code>audios</code>, cada uma com <code>url</code> e <code>funcao</code>), <code>quadros</code> (<code>primeiro</code>, <code>ultimo</code>), <code>cena</code>, <code>formato</code>,</p>
+<p><code>camera</code>, <code>vozes</code>, <code>acao</code> (lista com <code>t</code>, <code>texto</code> e <code>fala: {quem, diz}</code>), <code>audio_desc</code>, <code>travas</code>, <code>prompt_livre</code>,</p>
+<p><code>rosto_real</code>. Exemplos completos em <a href="modelos/"><code>modelos/</code></a>.</p>
+<h3>O que os testes cobrem</h3>
+<p>Os 10 modelos validam e montam; ordem dos blocos; falas entre aspas com o nome; trava de fim da fala; numeração</p>
+<p>das referências; limites de duração, proporção e referências; URL pública; mistura proibida de quadros e referências;</p>
+<p>avisos (falas demais, voz sem descrição, rosto real longo); custo; <code>enviar</code> sem <code>--sim</code> não toca a rede; envio com API</p>
+<p>falsa (createTask → recordInfo → download → registro do taskId); via Sand recusando; chave ausente; <code>emendar</code> e</p>
+<p><code>revisar</code> com vídeos de teste gerados pelo ffmpeg, inclusive clipe sem áudio e de outro tamanho; URL local ou privada barrada; via inexistente recusada.</p>
+<h3>Arquivos</h3>
+<table>
+<tr><th>Arquivo</th><th>Para quê</th></tr>
+<tr><th>`magi2.py`</th><th>o motor</th></tr>
+<tr><th>`modelos/`</th><th>10 pedidos prontos + receita da folha de personagem</th></tr>
+<tr><th>`tests/test_magi2.py`</th><th>a suíte</th></tr>
+<tr><th>`PROMPTS.md`</th><th>as dicas de prompt</th></tr>
+<tr><th>`FONTES.md`</th><th>ficha técnica, preços, vias de acesso e resultados de terceiros, com a fonte de cada um</th></tr>
+<tr><th>`PLAYBOOK.md`</th><th>da pasta vazia ao primeiro vídeo</th></tr>
+<tr><th>`FALHAS.md`</th><th>uma linha por falha corrigida</th></tr>
+</table>
+<h2>Uso responsável</h2>
+<p>Use rosto e voz só seus ou com autorização. Não gere vídeo que se passe por outra pessoa.</p>
+<p>Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-magi2</p>
+<h2>Licença</h2>
+<p>MIT</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-magi2">arckhe-magi2</a></div>
+</body>
+</html>

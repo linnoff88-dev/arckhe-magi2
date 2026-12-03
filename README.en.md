@@ -1,6 +1,6 @@
 # magi2 — AI video for ~6× less, with the right prompt
 
-[![magi2](guia/assets/banner-en.jpg)](https://inematds.github.io/magi2/guia/en/)
+[![magi2](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-magi2/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,12 +12,12 @@ the most expensive models. The kit brings prompt tips gathered from the sources,
 and an engine that builds the prompt, checks the model's limits and shows the cost before you spend. To generate, you
 need an account with an API that offers MAGI-2.
 
-> **Status (30/11/2026):** the kit is ready, but **INEMA has not tested it yet**; the tests in Portuguese
+> **Status (30/11/2026):** the kit is ready, but **ARCKHÉ AI has not tested it yet**; the tests in Portuguese
 > are waiting for API access. The numbers come from Sand.ai and from published tests (see [FONTES.md](FONTES.md) (in Portuguese)).
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/magi2/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-magi2/guia/en/**
 
 Build from scratch: **[PLAYBOOK.md](PLAYBOOK.md)** (in Portuguese) · How to write the prompt: **[PROMPTS.md](PROMPTS.md)** (in Portuguese)
 
@@ -26,7 +26,7 @@ Build from scratch: **[PLAYBOOK.md](PLAYBOOK.md)** (in Portuguese) · How to wri
 Open Claude Code or Codex in a folder of yours and paste:
 
 ```text
-Read https://github.com/inematds/magi2 (README, PROMPTS.md, FONTES.md and the modelos/ folder).
+Read https://github.com/linnoff88-dev/arckhe-magi2 (README, PROMPTS.md, FONTES.md and the modelos/ folder).
 My video idea: "<one sentence>". My files: <photos, videos, voice>.
 1. Tell me, in plain language, whether MAGI-2 works for this idea or whether it is one of the cases where it fails.
 2. If it works, write the request in YAML in the format of the templates, with the lines already written in the language of the video.
@@ -64,7 +64,7 @@ Who does it: 🧠 you · ⚙️ script · 🤖 Claude Code/Codex
 
 ### Install
 ```bash
-git clone https://github.com/inematds/magi2 && cd magi2
+git clone https://github.com/linnoff88-dev/arckhe-magi2 && cd magi2
 python3 -m unittest discover -s tests      # 29 testes, sem rede e sem chave
 python3 magi2.py pedido modelos/01-motion-graphics.yaml
 ```
@@ -107,7 +107,7 @@ API (createTask → recordInfo → download → taskId logging); Sand route refu
 ## Responsible use
 Use only your own face and voice, or ones you have permission to use. Do not generate video that passes itself off as another person.
 
-Free projects and courses: https://inema.club
+Free projects and courses: https://linnoff88-dev.github.io/arckhe-magi2
 
 ## License
 MIT

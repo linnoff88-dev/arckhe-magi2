@@ -79,12 +79,12 @@ magi2/
 ### Passo 1 — Pasta, arquivos e ferramentas · 🧠 você
 Objetivo: ter a pasta com os arquivos e o que o motor precisa.
 
-Caminho curto (recomendado): `git clone https://github.com/inematds/magi2 ~/projetos/magi2 && cd ~/projetos/magi2`
+Caminho curto (recomendado): `git clone https://github.com/linnoff88-dev/arckhe-magi2 ~/projetos/magi2 && cd ~/projetos/magi2`
 
 Do zero, numa pasta vazia, baixando cada arquivo:
 ```bash
 mkdir -p ~/projetos/magi2 && cd ~/projetos/magi2
-B=https://raw.githubusercontent.com/inematds/magi2/main
+B=https://raw.githubusercontent.com/linnoff88-dev/arckhe-magi2/main
 for f in magi2.py PROMPTS.md FONTES.md PLAYBOOK.md tests/test_magi2.py modelos/folha-personagem.md \
          modelos/01-motion-graphics.yaml modelos/02-anuncio-ugc.yaml modelos/03-personagem-falando.yaml \
          modelos/04-editar-video.yaml modelos/05-copiar-gestos.yaml modelos/06-cena-elenco.yaml \

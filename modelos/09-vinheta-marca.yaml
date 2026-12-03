@@ -13,8 +13,8 @@ cena: >
 acao:
   - {t: "0:00-0:03", texto: "Um ponto dourado acende no centro e desliza até o produto."}
   - {t: "0:03-0:06", texto: "A câmera gira devagar em volta do produto, o ponto desenha uma linha de luz."}
-  - {t: "0:06-0:08", texto: 'A linha vira o logo da Image 1. Embaixo, letra por letra: "grátis no inema.club".'}
+  - {t: "0:06-0:08", texto: 'A linha vira o logo da Image 1. Embaixo, letra por letra: "grátis no https://linnoff88-dev.github.io/arckhe-magi2".'}
 audio_desc: Um sino suave, um whoosh curto, um impacto grave no logo.
 travas:
-  - 'O texto é exatamente "grátis no inema.club". Nenhum outro texto.'
+  - 'O texto é exatamente "grátis no https://linnoff88-dev.github.io/arckhe-magi2". Nenhum outro texto.'
   - O logo não muda de cor nem de forma.
