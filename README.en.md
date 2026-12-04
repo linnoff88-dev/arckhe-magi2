@@ -1,6 +1,6 @@
 # magi2 — AI video for ~6× less, with the right prompt
 
-[![magi2](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-magi2/guia/en/)
+[![magi2](https://linnoff88-dev.github.io/arckhe-magi2/guia/)](https://linnoff88-dev.github.io/arckhe-magi2/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
