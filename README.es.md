@@ -107,7 +107,7 @@ simulada (createTask → recordInfo → descarga → registro del taskId); la v�
 ## Uso responsable
 Usa solo tu propio rostro y tu propia voz, o los de otras personas con autorización. No generes videos que suplanten a otra persona.
 
-Proyectos y cursos gratuitos: https://linnoff88-dev.github.io/arckhe-magi2
+Proyectos y cursos gratuitos: https://linnoff88-dev.github.io/arckhe-magi2/
 
 ## Licencia
 MIT

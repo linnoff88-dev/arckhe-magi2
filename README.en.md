@@ -107,7 +107,7 @@ API (createTask → recordInfo → download → taskId logging); Sand route refu
 ## Responsible use
 Use only your own face and voice, or ones you have permission to use. Do not generate video that passes itself off as another person.
 
-Free projects and courses: https://linnoff88-dev.github.io/arckhe-magi2
+Free projects and courses: https://linnoff88-dev.github.io/arckhe-magi2/
 
 ## License
 MIT

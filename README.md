@@ -107,7 +107,7 @@ falsa (createTask → recordInfo → download → registro do taskId); via Sand 
 ## Uso responsável
 Use rosto e voz só seus ou com autorização. Não gere vídeo que se passe por outra pessoa.
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-magi2
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-magi2/
 
 ## Licença
 MIT
